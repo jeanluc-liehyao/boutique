@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "email": "demo@boutique.test",
+    "password": "$2b$10$Kpk/08Fr/k1oaHFr4sOjjOQn4hEsAqQWTdfCD9DVo/iPHMMQuBNyK",
+    "name": "Visiteur",
+    "cart": []
+  }
+]
